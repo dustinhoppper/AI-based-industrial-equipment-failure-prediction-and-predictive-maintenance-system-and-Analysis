@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+**/.venv/
+**/venv/
+**/env/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Vercel
+.vercel/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local database
+Predictive_Maintenance_Backend/predictive_maintenance.db
+
+# User-uploaded files
+Predictive_Maintenance_Backend/uploads/
+
+# Extra project documents
+Project Report.docx
+final 2.pdf
